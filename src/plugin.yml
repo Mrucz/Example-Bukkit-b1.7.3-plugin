@@ -1,0 +1,4 @@
+name: YourPluginNameHere
+main: pl.mrucz.ExamplePlugin.ExamplePlugin
+version: 0.1.0_SNAPSHOT
+description: Your Plugin Description Here.
